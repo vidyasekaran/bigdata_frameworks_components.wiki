@@ -1,5 +1,15 @@
 Welcome to the bigdata_frameworks_components wiki!
 
+https://community.hortonworks.com/questions/68406/what-is-the-difference-between-apache-atlas-and-ap.html
+Atlas:
+
+-really like an 'atlas' to almost all of the metadata that is around in HDP like Hive metastore, Falcon repo, Kafka topics, Hbase table etc. This single view on metadata makes for some powerfull searching capabilities on top of that with full text search (based on solr)
+
+-Since Atlas has this comprehensive view on metadata it is also capable of providing insight in lineage, so it can tell by combining Hive DDL's what table was the source for another table.
+
+-Another core feature is that you assign tags to all metadata entities on Atlas. So you can say that column B in Hive table Y holds sensitive data by assigning a 'PII' tag to it. But a hdfs folder can also be assigned a 'PII' tag or a CF from Hbase. From there you can create tag based policies from Ranger to manage access to anything 'PII' tagged in Atlas.
+
+
 list of hadoop frameworks which we can use to select for a particular usecase.
 
 Data Governance - 
