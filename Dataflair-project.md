@@ -37,11 +37,18 @@ Develop MapReduce programs to solve following KPIs:
 3. We wish to know how have the genres ranked by Average Rating, for each profession and
 age group. The age groups to be considered are: 18-35, 36-50 and 50+.
 
+Mapreduce reduce side join and top n records pattern with real world example
+http://timepasstechies.com/mapreduce-reduce-side-join-top-n-records-pattern-real-world-example/
+
 This url has the solution to join multiple files using map side join
 http://www.javamakeuse.com/2016/03/mapreduce-map-side-join-example-hadoop.html
 
 Map-side join example - Java code for joining two datasets - one large (tsv format), and one with lookup data (text), made available through DistributedCache
 https://gist.github.com/airawat/6587341
+http://rajkrrsingh.blogspot.in/2013/10/hadoop-joining-two-datasets-using-map.html
+
+
+
 
 Useful MapReduce Tutorial
 https://hadoop.apache.org/docs/r2.8.0/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html
