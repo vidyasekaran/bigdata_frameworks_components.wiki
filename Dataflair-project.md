@@ -14,4 +14,19 @@ use map reduce for Movie_Lens_Project.url
 https://www.youtube.com/watch?v=DjdkYKNWDxI  (frank Kane) - conceptual 
 
 https://www.youtube.com/watch?v=JG4PvCNmDyc  - map reduce code for movie lens.
+====
 
+Movie lens project analysis
+----------------------------
+Data present in each file 
+
+(movies) : MovieID::Title::Genres                     ==> 1::Toy Story (1995)::Animation|Children's|Comedy
+(ratings): UserID::MovieID::Rating::Timestamp         ==> 1::1193::5::978300760
+(users)  : UserID::Gender::Age::Occupation::Zip-code  ==> 1::F::1::10::48067
+
+Develop MapReduce programs to solve following KPIs:
+***************************************************
+1. Top ten most viewed movies with their movies Name (Ascending or Descending order)
+2. Top twenty rated movies (Condition: The movie should be rated/viewed by at least 40 users)
+3. We wish to know how have the genres ranked by Average Rating, for each profession and
+age group. The age groups to be considered are: 18-35, 36-50 and 50+.
