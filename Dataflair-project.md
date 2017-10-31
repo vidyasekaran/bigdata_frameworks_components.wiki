@@ -50,8 +50,9 @@ Map-side join example - Java code for joining two datasets - one large (tsv form
 https://gist.github.com/airawat/6587341
 http://rajkrrsingh.blogspot.in/2013/10/hadoop-joining-two-datasets-using-map.html
 
+Hadoop Project on NCDC ( National Climate Data Center – NOAA ) Dataset
 
-
+https://www.eduonix.com/blog/bigdata-and-hadoop/hadoop-project-on-ncdc-national-climate-data-center-noaa-dataset/
 
 Useful MapReduce Tutorial
 https://hadoop.apache.org/docs/r2.8.0/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html
