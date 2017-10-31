@@ -53,3 +53,4 @@ http://rajkrrsingh.blogspot.in/2013/10/hadoop-joining-two-datasets-using-map.htm
 Useful MapReduce Tutorial
 https://hadoop.apache.org/docs/r2.8.0/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html
 
+https://wikis.nyu.edu/display/NYUHPC/Big+Data+Tutorial+1%3A+MapReduce
