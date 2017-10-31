@@ -16,6 +16,9 @@ Twitter sentiment analysis using Hive
 Refer Hive udf samples here
 https://dzone.com/articles/writing-custom-hive-udf-andudaf
 
+Mutiple Input Files In MapReduce: The Easy Way
+http://dailyhadoopsoup.blogspot.in/2014/01/mutiple-input-files-in-mapreduce-easy.html
+
 use map reduce for Movie_Lens_Project.url  
 https://www.youtube.com/watch?v=DjdkYKNWDxI  (frank Kane) - conceptual 
 
