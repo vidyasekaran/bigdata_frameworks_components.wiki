@@ -1,3 +1,9 @@
+Book to master big data architecture
+
+Learning Path: Architect and Build Big Data Applications
+
+
+
 -Proficient understanding of distributed computing principles
 
 -Management of Hadoop cluster, with all included services
