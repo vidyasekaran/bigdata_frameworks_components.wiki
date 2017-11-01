@@ -4,7 +4,7 @@ Learning Path: Architect and Build Big Data Applications
 
 https://www.analyticsvidhya.com/blog/2017/03/big-data-learning-path-for-all-engineers-and-data-scientists-out-there/
 
-Read Mapreduce design pattern book from orielly
+Read Mapreduce design pattern book from orielly - soft copy download - http://barbie.uta.edu/~jli/Resources/MapReduce&Hadoop/MapReduce%20Design%20Patterns.pdf
 
 -Proficient understanding of distributed computing principles
 
