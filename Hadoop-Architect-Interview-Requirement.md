@@ -2,7 +2,9 @@ Book to master big data architecture
 
 Learning Path: Architect and Build Big Data Applications
 
+https://www.analyticsvidhya.com/blog/2017/03/big-data-learning-path-for-all-engineers-and-data-scientists-out-there/
 
+Read Mapreduce design pattern book from orielly
 
 -Proficient understanding of distributed computing principles
 
