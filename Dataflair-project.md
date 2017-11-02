@@ -65,3 +65,8 @@ https://hadoop.apache.org/docs/r2.8.0/hadoop-mapreduce-client/hadoop-mapreduce-c
 
 Hadoop Project on NCDC ( National Climate Data Center – NOAA ) Dataset
 https://wikis.nyu.edu/display/NYUHPC/Big+Data+Tutorial+1%3A+MapReduce
+
+Project tips
+
+Joining Two Files Using MultipleInput In Hadoop MapReduce - MapSide Join
+http://unmeshasreeveni.blogspot.in/2014/12/joining-two-files-using-multipleinput.html
