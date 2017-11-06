@@ -72,3 +72,5 @@ Project tips
 
 Joining Two Files Using MultipleInput In Hadoop MapReduce - MapSide Join
 http://unmeshasreeveni.blogspot.in/2014/12/joining-two-files-using-multipleinput.html
+
+https://stackoverflow.com/questions/46313945/joining-of-multiple-files-using-map-reduce
