@@ -40,7 +40,8 @@ Develop MapReduce programs to solve following KPIs:
 3. We wish to know how have the genres ranked by Average Rating, for each profession and
 age group. The age groups to be considered are: 18-35, 36-50 and 50+.
 
-
+dataset joins
+http://codingjunkie.net/mapside-joins/
 
 Hadoop Map Reduce – Joining Data sets – JOINS
 https://teqreference.wordpress.com/2015/02/26/hadoop-map-reduce-joining-data-sets-joins/
