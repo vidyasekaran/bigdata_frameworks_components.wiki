@@ -42,6 +42,10 @@ age group. The age groups to be considered are: 18-35, 36-50 and 50+.
 
 
 
+Hadoop Map Reduce – Joining Data sets – JOINS
+https://teqreference.wordpress.com/2015/02/26/hadoop-map-reduce-joining-data-sets-joins/
+
+
 This url has the solution to join multiple files using map side join
 http://www.javamakeuse.com/2016/03/mapreduce-map-side-join-example-hadoop.html (currently using this)
 and combine this for top 10 most viewed : http://timepasstechies.com/mapreduce-topn/
