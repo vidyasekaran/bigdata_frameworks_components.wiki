@@ -33,6 +33,11 @@ Data present in each file
 (ratings): UserID::MovieID::Rating::Timestamp         ==> 1::1193::5::978300760
 (users)  : UserID::Gender::Age::Occupation::Zip-code  ==> 1::F::1::10::48067
 
+
+troubleshoot
+https://stackoverflow.com/questions/30198717/how-do-i-output-custom-classes-having-lists-etc-data-structure-from-a-map-progra
+https://stackoverflow.com/questions/30228764/how-can-we-pass-listtext-as-mapper-output
+
 Develop MapReduce programs to solve following KPIs:
 ***************************************************
 1. Top ten most viewed movies with their movies Name (Ascending or Descending order)
