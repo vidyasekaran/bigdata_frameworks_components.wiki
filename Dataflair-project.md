@@ -63,6 +63,9 @@ Mapreduce reduce side join and top n records pattern with real world example
 http://timepasstechies.com/mapreduce-reduce-side-join-top-n-records-pattern-real-world-example/
 and combine this for top 10 most viewed http://timepasstechies.com/mapreduce-topn/ 
 
+Problem to solve : We wish to know how have the genres ranked by Average Rating, for each profession and age group. The age groups to be considered are: 18-35, 36-50 and 50+.
+
+http://timepasstechies.com/mapreduce-replicatereduce-side-joinaverage-pattern-real-world-example/
 
 Map-side join example - Java code for joining two datasets - one large (tsv format), and one with lookup data (text), made available through DistributedCache
 https://gist.github.com/airawat/6587341
