@@ -1,1 +1,1 @@
-Build Claroline - https://github.com/claroline/Claroline/
+Steps to Build Claroline - https://github.com/claroline/Claroline/
