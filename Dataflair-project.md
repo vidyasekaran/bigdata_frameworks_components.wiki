@@ -97,4 +97,14 @@ Sentiment analysis is the analysis of people’s opinions, sentiments, evaluatio
 http://blog.cloudera.com/blog/2012/09/analyzing-twitter-data-with-hadoop/
 
 collect twitter data using twitter4j
-https://acadgild.com/blog/streaming-twitter-data-using-flume/
+https://acadgild.com/blog/streaming-twitter-data-using-flume/ (Continue from Step 9)
+
+Twitter
+-------
+vidyan_sentiment
+
+	Access Token	3038785524-tmffW4bba5cznrwm4p7DrOpT5n12oB2PTfFwvlQ
+Access Token Secret	cIqT7Dqzav6VywaPUxAuQDYJ7uYvA4v36vXmRJ9Q0ldGU
+
+	Consumer Key (API Key)	m3q61xnjSRa65eRhe5TzeB33N
+Consumer Secret (API Secret)	xZIj4hmMHpfiQ8CmNiesZa3VJLgJ9mjfF9qqYwJqflGqJdD7l9
