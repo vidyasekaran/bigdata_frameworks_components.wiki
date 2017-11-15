@@ -114,7 +114,12 @@ Good Hadoop book
 
 
 chapter 5 - Twitter sentiment analysis using Hive
-Hadoop Real-World Solutions Cookbook - setup hadoop in aws,setup balancer etc..with lots of real world example
-Hadoop operations  - convers troubleshooting,security
+1.Hadoop Real-World Solutions Cookbook - setup hadoop in aws,setup balancer etc..with lots of real world example
+2.Hadoop operations  - convers troubleshooting,security
+3. Hadoop MapReduce v2 Cookbook - Second Edition - Explore the Hadoop MapReduce v2 ecosystem to gain insights from very large datasets  - Using Apache Whirr to deploy an Apache Hadoop cluster in a cloud environment
+ -join 2 dataset in mapreduce - benchmark hdfs, mapreduce etc..
 
+
+1. Learn benchmark hdfs, mapreduce etc,apache whirr to deploy mp to cloud.. from Hadoop MapReduce v2 Cookbook - Second Edition
+2. setup aws hadoop cluster from Hadoop Real-World Solutions Cookbook
 
