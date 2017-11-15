@@ -108,3 +108,8 @@ Access Token Secret	cIqT7Dqzav6VywaPUxAuQDYJ7uYvA4v36vXmRJ9Q0ldGU
 
 	Consumer Key (API Key)	m3q61xnjSRa65eRhe5TzeB33N
 Consumer Secret (API Secret)	xZIj4hmMHpfiQ8CmNiesZa3VJLgJ9mjfF9qqYwJqflGqJdD7l9
+
+
+
+chapter 5 - Twitter sentiment analysis using Hive
+Hadoop Real-World Solutions Cookbook
