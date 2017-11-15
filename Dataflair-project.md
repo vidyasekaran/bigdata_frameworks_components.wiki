@@ -95,3 +95,6 @@ https://stackoverflow.com/questions/46313945/joining-of-multiple-files-using-map
 Sentiment analysis is the analysis of people’s opinions, sentiments, evaluations, appraisals, attitudes and emotions in relation to entities like individuals, products, events, services, organizations and topics by classifying the expressions as negative / positive opinions.
 
 http://blog.cloudera.com/blog/2012/09/analyzing-twitter-data-with-hadoop/
+
+collect twitter data using twitter4j
+https://acadgild.com/blog/streaming-twitter-data-using-flume/
