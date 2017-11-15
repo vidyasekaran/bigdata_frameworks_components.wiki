@@ -119,6 +119,7 @@ chapter 5 - Twitter sentiment analysis using Hive
 3. Hadoop MapReduce v2 Cookbook - Second Edition - Explore the Hadoop MapReduce v2 ecosystem to gain insights from very large datasets  - Using Apache Whirr to deploy an Apache Hadoop cluster in a cloud environment
  -join 2 dataset in mapreduce - benchmark hdfs, mapreduce etc..
 4.Deep Learning with Hadoop - this book is for software engineers who already have a knowledge of big data, deep learning, and statistical modeling, but want to rapidly gain knowledge of how deep learning can be used for big data and vice versa.
+5. Hadoop blueprint - realworld It has very complete and useful real world use cases of using Hadoop and its ecosystem. Chapters explain Big Data technology trends like IOT , Data Lakes and how Hadoop fits with is ecosystem to solve those problems. Analyze Sensor Data Using Hadoop, Building a data lake, Building a Fraud Detection System, Churn Detection are my favorites chapters where the authors bring with examples the steps of using Hadoop ecosystem. In Summary, if you want to learn Hadoop with examples, this is the right book for you.
 
 1. Learn benchmark hdfs, mapreduce etc,apache whirr to deploy mp to cloud.. from Hadoop MapReduce v2 Cookbook - Second Edition
 2. setup aws hadoop cluster from Hadoop Real-World Solutions Cookbook
