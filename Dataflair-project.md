@@ -105,6 +105,9 @@ https://data-flair.training/blogs/apache-flume-installation-tutorial/
 to install hive but hive installed from --You can install all softwares from here..
 http://www.bogotobogo.com/Hadoop/BigData_hadoop_CDH5_Hive_Upgrade_2.php
 
+download 
+http://archive.cloudera.com/tarballs/
+
 Twitter
 -------
 vidyan_sentiment
