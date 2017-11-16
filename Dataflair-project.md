@@ -102,7 +102,7 @@ https://acadgild.com/blog/streaming-twitter-data-using-flume/ (Continue from Ste
 Use below link to install flume
 https://data-flair.training/blogs/apache-flume-installation-tutorial/
 
-to install hive but hive installed from 
+to install hive but hive installed from --You can install all softwares from here..
 http://www.bogotobogo.com/Hadoop/BigData_hadoop_CDH5_Hive_Upgrade_2.php
 
 Twitter
