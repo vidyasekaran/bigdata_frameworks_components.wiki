@@ -99,6 +99,12 @@ http://blog.cloudera.com/blog/2012/09/analyzing-twitter-data-with-hadoop/
 collect twitter data using twitter4j
 https://acadgild.com/blog/streaming-twitter-data-using-flume/ (Continue from Step 9)
 
+Use below link to install flume
+https://data-flair.training/blogs/apache-flume-installation-tutorial/
+
+to install hive but hive installed from http://www-eu.apache.org/dist/hive/hive-2.3.2/
+https://data-flair.training/blogs/apache-hive-installation-tutorial/
+
 Twitter
 -------
 vidyan_sentiment
