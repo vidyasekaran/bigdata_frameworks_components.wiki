@@ -2,7 +2,8 @@ Refer Hadoop Real world solutions cookbook - second edition.
 a.Writing the Map Reduce program in Java to analyze web log data
 b.Performing Reduce side Joins using Map Reduce
 
-
+has some examples
+http://hadooptutorial.info/twitter-data-analysis-using-hadoop-flume/
 
 sentiment analysis using mapreduce..
 https://acadgild.com/blog/mapreduce-use-case-sentiment-analysis-twitter-data/
