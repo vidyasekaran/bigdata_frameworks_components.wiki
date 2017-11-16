@@ -1,3 +1,6 @@
+Good site for hadoop
+http://www.thecloudavenue.com/p/hadoopresources.html
+
 https://github.com/yusuke/twitter4j/blob/master/twitter4j-examples/src/main/java/twitter4j/examples/search/SearchTweets.java
 http://twitter4j.org/en/api-support.html
 http://twitter4j.org/en/code-examples.html
