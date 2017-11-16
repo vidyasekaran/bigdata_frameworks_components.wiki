@@ -98,6 +98,8 @@ http://blog.cloudera.com/blog/2012/09/analyzing-twitter-data-with-hadoop/
 
 collect twitter data using twitter4j
 https://acadgild.com/blog/streaming-twitter-data-using-flume/ (Continue from Step 9)
+use mapreduce for sentiment analysis
+https://acadgild.com/blog/mapreduce-use-case-sentiment-analysis-twitter-data/
 
 Use below link to install flume
 https://data-flair.training/blogs/apache-flume-installation-tutorial/
