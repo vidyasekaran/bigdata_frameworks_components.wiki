@@ -12,3 +12,16 @@ http://www.bits-pilani.ac.in/university/wilp/BigDataEngineering
 
 sentiment analysis
 http://blog.cloudera.com/blog/2012/11/analyzing-twitter-data-with-hadoop-part-3-querying-semi-structured-data-with-hive/
+
+http://blog.cloudera.com/blog/2012/10/analyzing-twitter-data-with-hadoop-part-2-gathering-data-with-flume/
+Twitter Avro to JSON
+https://stackoverflow.com/questions/37324561/retrieving-data-from-twitter-using-flume-and-storing-to-hdfs-in-json-format
+
+MapReduce on Avro Data Files
+https://dzone.com/articles/mapreduce-avro-data-files
+
+miguno/avro-hadoop-starter
+https://github.com/miguno/avro-hadoop-starter
+
+Big data serialization using Apache Avro with Hadoop
+https://www.ibm.com/developerworks/library/bd-avrohadoop/index.html
