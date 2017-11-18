@@ -1,0 +1,1 @@
+http://bigdatanalysis.blogspot.in/2014/02/collecting-tweets-in-hadoop-using-flume.html
