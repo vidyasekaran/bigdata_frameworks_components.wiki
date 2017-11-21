@@ -5,6 +5,9 @@ b.Performing Reduce side Joins using Map Reduce
 has some examples
 http://hadooptutorial.info/twitter-data-analysis-using-hadoop-flume/
 
+How-to: Analyze Twitter Data with Apache Hadoop
+http://blog.cloudera.com/blog/2012/09/analyzing-twitter-data-with-hadoop/
+
 sentiment analysis using mapreduce..
 https://acadgild.com/blog/mapreduce-use-case-sentiment-analysis-twitter-data/
 
