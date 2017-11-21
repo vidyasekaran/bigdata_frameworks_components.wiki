@@ -1,3 +1,6 @@
+MapReduce on Avro Data Files
+https://dzone.com/articles/mapreduce-avro-data-files
+
 Refer Hadoop Real world solutions cookbook - second edition.
 a.Writing the Map Reduce program in Java to analyze web log data
 b.Performing Reduce side Joins using Map Reduce
