@@ -1,5 +1,7 @@
 MapReduce on Avro Data Files
 https://dzone.com/articles/mapreduce-avro-data-files
+https://github.com/miguno/avro-cli-examples#avro-to-json
+http://www.michael-noll.com/blog/2013/03/17/reading-and-writing-avro-files-from-the-command-line/
 
 Refer Hadoop Real world solutions cookbook - second edition.
 a.Writing the Map Reduce program in Java to analyze web log data
