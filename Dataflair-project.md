@@ -11,6 +11,9 @@ https://acadgild.com/blog/sentiment-analysis-on-tweets-with-apache-hive-using-af
 How to load data from a text file to Hive table
 http://www.learn4master.com/learn-how-to/how-to-load-data-from-a-text-file-to-hive-table
 
+--Practical Data Science with Hadoop and Spark: Designing and Building Effective Analytics at Scale
+http://www.informit.com/articles/article.aspx?p=2756471&seqNum=4
+
 sentiment an commands used in hive side
 
 create external table load_tweets(id BIGINT,text STRING) ROW FORMAT delimited fields terminated by '\t' stored as textfile; 
