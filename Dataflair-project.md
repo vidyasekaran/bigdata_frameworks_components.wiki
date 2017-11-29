@@ -1,3 +1,6 @@
+Got AFINN dictionary from below url
+http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010
+
 MapReduce on Avro Data Files
 https://dzone.com/articles/mapreduce-avro-data-files
 https://github.com/miguno/avro-cli-examples#avro-to-json
