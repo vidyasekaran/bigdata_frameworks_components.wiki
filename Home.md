@@ -25,3 +25,7 @@ https://github.com/miguno/avro-hadoop-starter
 
 Big data serialization using Apache Avro with Hadoop
 https://www.ibm.com/developerworks/library/bd-avrohadoop/index.html
+
+
+Spark Kerberos authentication
+Refer chap 13 - Mastering Spark for Data Science by Matthew Hallett; Antoine Amend; Andrew Morgan; David George
